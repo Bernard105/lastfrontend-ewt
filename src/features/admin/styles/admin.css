@@ -1,0 +1,291 @@
+.admin-grid {
+  display: grid;
+  gap: 20px;
+}
+
+.admin-grid.columns-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.admin-grid.columns-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.admin-grid.columns-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.admin-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.admin-metric-card {
+  padding: 20px;
+  border-radius: 24px;
+  border: 1px solid var(--app-border);
+  background: var(--surface-card-2);
+  display: grid;
+  gap: 10px;
+}
+
+.admin-metric-card header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.admin-metric-card span {
+  color: var(--app-muted);
+  font-size: 13px;
+}
+
+.admin-metric-card strong {
+  font-size: clamp(24px, 3vw, 34px);
+  letter-spacing: -0.04em;
+}
+
+.admin-metric-card p {
+  margin: 0;
+  color: var(--app-muted);
+  line-height: 1.6;
+}
+
+.admin-chart-card {
+  min-height: 380px;
+}
+
+.admin-chart-card.compact {
+  min-height: 320px;
+}
+
+.admin-chart-wrap {
+  position: relative;
+  min-height: 260px;
+}
+
+.admin-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.admin-toolbar-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.admin-toolbar .ui-button,
+.admin-toolbar input,
+.admin-toolbar select {
+  min-height: 46px;
+}
+
+.admin-toolbar input {
+  min-width: min(320px, 100%);
+}
+
+.admin-table-card {
+  overflow: hidden;
+}
+
+.admin-table-wrap {
+  overflow-x: auto;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 860px;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 15px 14px;
+  border-bottom: 1px solid var(--app-border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.admin-table th {
+  color: var(--app-muted);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.admin-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+:root[data-app-theme='light'] .admin-table tbody tr:hover {
+  background: rgba(23, 32, 49, 0.02);
+}
+
+.admin-primary-cell {
+  display: grid;
+  gap: 4px;
+}
+
+.admin-primary-cell strong {
+  font-size: 14px;
+}
+
+.admin-primary-cell span,
+.admin-muted,
+.admin-list-meta,
+.admin-activity-item p,
+.admin-top-workspace-meta,
+.admin-pagination-note {
+  color: var(--app-muted);
+}
+
+.admin-inline-badges,
+.admin-inline-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.admin-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.admin-pagination-controls {
+  display: flex;
+  gap: 10px;
+}
+
+.admin-split-list {
+  display: grid;
+  gap: 14px;
+}
+
+.admin-activity-item,
+.admin-top-workspace-row {
+  display: grid;
+  gap: 8px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--app-border);
+}
+
+.admin-activity-item:last-child,
+.admin-top-workspace-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.admin-activity-item header,
+.admin-top-workspace-row header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.admin-activity-item h3,
+.admin-top-workspace-row h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.admin-activity-item p,
+.admin-top-workspace-row p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.admin-activity-meta,
+.admin-top-workspace-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.admin-callout {
+  padding: 16px 18px;
+  border-radius: 20px;
+  border: 1px solid rgba(245, 198, 112, 0.28);
+  background: rgba(245, 198, 112, 0.1);
+}
+
+.admin-callout strong {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.admin-callout p {
+  margin: 0;
+  color: var(--app-muted);
+  line-height: 1.6;
+}
+
+.admin-kpi-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.admin-list-stack {
+  display: grid;
+  gap: 10px;
+}
+
+.admin-list-stack article {
+  padding: 16px;
+  border-radius: 18px;
+  border: 1px solid var(--app-border);
+  background: var(--surface-card-2);
+}
+
+.admin-table-empty {
+  padding: 26px;
+}
+
+@media (max-width: 1180px) {
+  .admin-metrics-grid,
+  .admin-grid.columns-4,
+  .admin-grid.columns-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .admin-metrics-grid,
+  .admin-grid.columns-4,
+  .admin-grid.columns-3,
+  .admin-grid.columns-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-toolbar {
+    align-items: stretch;
+  }
+
+  .admin-toolbar-group {
+    width: 100%;
+  }
+
+  .admin-pagination {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .admin-pagination-controls {
+    width: 100%;
+  }
+
+  .admin-pagination-controls .ui-button {
+    flex: 1 1 0;
+  }
+}

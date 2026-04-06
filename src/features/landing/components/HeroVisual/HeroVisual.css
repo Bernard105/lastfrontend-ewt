@@ -1,0 +1,133 @@
+.ewt-page .ewt-hero-visual {
+  margin-top: 64px;
+  border: 1px solid var(--border);
+  border-radius: 28px;
+  overflow: hidden;
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02)),
+    linear-gradient(135deg, rgba(178, 128, 255, 0.14), rgba(57, 211, 255, 0.08));
+  box-shadow: var(--shadow);
+}
+
+.ewt-page.theme-light .ewt-hero-visual {
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.86), rgba(248, 250, 255, 0.82)),
+    linear-gradient(135deg, rgba(124, 77, 255, 0.08), rgba(46, 124, 255, 0.05));
+}
+
+.ewt-page .ewt-hero-window-top {
+  height: 48px;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  border-bottom: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.04);
+  position: relative;
+}
+
+.ewt-page .ewt-traffic-lights { display: flex; gap: 7px; }
+.ewt-page .ewt-traffic-lights span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #5b6575;
+}
+.ewt-page .ewt-traffic-lights span:nth-child(1) { background: #f87171; }
+.ewt-page .ewt-traffic-lights span:nth-child(2) { background: #fbbf24; }
+.ewt-page .ewt-traffic-lights span:nth-child(3) { background: #34d399; }
+
+.ewt-page .ewt-window-title {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  color: color-mix(in srgb, var(--text) 48%, transparent);
+}
+
+.ewt-page .ewt-hero-window-body {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  min-height: 540px;
+}
+
+.ewt-page .ewt-sidebar-mock {
+  padding: 24px 18px;
+  border-right: 1px solid var(--border);
+  background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+}
+
+.ewt-page .ewt-efficiency-card,
+.ewt-page .ewt-list-card {
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  padding: 14px;
+}
+
+.ewt-page .ewt-list-card {
+  margin-top: 14px;
+  min-height: 200px;
+}
+
+.ewt-page .ewt-efficiency-row {
+  margin-top: 24px;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.ewt-page .ewt-efficiency-row strong {
+  font-size: 34px;
+  color: var(--purple);
+}
+
+.ewt-page .ewt-efficiency-row span {
+  font-size: 10px;
+  color: var(--muted-2);
+  letter-spacing: 0.16em;
+}
+
+.ewt-page .ewt-mock-line {
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+.ewt-page.theme-light .ewt-mock-line {
+  background: rgba(23, 32, 49, 0.12);
+}
+
+.ewt-page .ewt-mock-line.short { width: 48%; }
+.ewt-page .ewt-mock-line.medium { width: 75%; }
+.ewt-page .ewt-mock-line.tiny { height: 4px; width: 80%; opacity: 0.4; }
+.ewt-page .ewt-mock-line.purple { background: linear-gradient(90deg, rgba(191,132,255,0.9), rgba(191,132,255,0.25)); }
+.ewt-page .ewt-mock-line.cyan { background: linear-gradient(90deg, rgba(79,220,255,0.7), rgba(79,220,255,0.15)); }
+
+.ewt-page .ewt-canvas-mock {
+  position: relative;
+  padding: 38px;
+  background:
+    radial-gradient(circle at 60% 20%, rgba(83, 246, 255, 0.12), transparent 35%),
+    radial-gradient(circle at 30% 65%, rgba(137, 92, 255, 0.1), transparent 26%),
+    linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.02));
+}
+
+.ewt-page .ewt-canvas-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 70px 42px;
+  min-height: 100%;
+  align-content: center;
+  opacity: 0.46;
+}
+
+.ewt-page .ewt-canvas-col { display: flex; flex-direction: column; gap: 10px; }
+
+@media (max-width: 1100px) {
+  .ewt-page .ewt-hero-window-body { grid-template-columns: 1fr; }
+  .ewt-page .ewt-sidebar-mock { display: none; }
+}

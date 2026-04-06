@@ -1,0 +1,235 @@
+.dashboard-highlight-grid,
+.dashboard-chart-grid {
+  display: grid;
+  gap: 20px;
+}
+
+.dashboard-highlight-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.dashboard-chart-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.dashboard-highlight-card,
+.dashboard-chart-card {
+  min-width: 0;
+}
+
+.dashboard-highlight-card {
+  min-height: 188px;
+  display: grid;
+  gap: 14px;
+  align-content: start;
+  padding: 24px;
+}
+
+.dashboard-highlight-label {
+  color: var(--app-muted);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.dashboard-highlight-value {
+  margin-top: 2px;
+  font-size: clamp(30px, 3vw, 42px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.05em;
+}
+
+.dashboard-highlight-meta,
+.dashboard-chart-footer,
+.dashboard-task-meta,
+.dashboard-signal-row,
+.dashboard-task-title-row,
+.dashboard-card-inline-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.dashboard-highlight-meta {
+  margin-top: auto;
+  color: var(--app-muted);
+  font-size: 13px;
+}
+
+.dashboard-chart-card {
+  height: 100%;
+}
+
+.dashboard-chart-body {
+  height: 240px;
+}
+
+.dashboard-chart-footer {
+  justify-content: space-between;
+  margin-top: 16px;
+  padding-top: 2px;
+  color: var(--app-muted);
+  font-size: 13px;
+}
+
+.dashboard-focus-alert {
+  margin: 2px 0 0;
+  align-items: flex-start;
+  padding: 18px 20px;
+}
+
+.dashboard-focus-alert-success {
+  border-color: rgba(84, 211, 155, 0.24);
+  background: rgba(84, 211, 155, 0.08);
+}
+
+.dashboard-focus-alert-warning {
+  border-color: rgba(245, 198, 112, 0.26);
+  background: rgba(245, 198, 112, 0.1);
+}
+
+.dashboard-focus-alert-info {
+  border-color: rgba(106, 203, 255, 0.24);
+  background: rgba(106, 203, 255, 0.08);
+}
+
+.dashboard-main-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(320px, 0.85fr);
+  gap: 20px;
+}
+
+.dashboard-span-2 {
+  min-width: 0;
+}
+
+.dashboard-task-list,
+.dashboard-signal-stack {
+  display: grid;
+  gap: 12px;
+}
+
+.dashboard-task-row,
+.dashboard-signal-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px;
+  border-radius: 22px;
+  border: 1px solid var(--app-border);
+  background: var(--surface-card-2);
+  min-width: 0;
+  transition: border-color 160ms ease, background 160ms ease, transform 160ms ease;
+}
+
+.dashboard-task-row:hover,
+.dashboard-signal-row:hover {
+  border-color: var(--accent-border);
+  transform: translateY(-1px);
+}
+
+.dashboard-task-row {
+  align-items: flex-start;
+}
+
+.dashboard-task-main,
+.dashboard-task-side,
+.dashboard-signal-row > div {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+
+.dashboard-task-main {
+  min-width: 0;
+  flex: 1;
+}
+
+.dashboard-task-title-row strong,
+.dashboard-signal-row strong {
+  font-size: 16px;
+  letter-spacing: -0.02em;
+}
+
+.dashboard-row-title {
+  font-size: 16px;
+  letter-spacing: -0.02em;
+}
+
+.dashboard-task-main p,
+.dashboard-signal-row p {
+  margin: 0;
+  line-height: 1.6;
+  color: var(--app-muted);
+}
+
+.dashboard-task-meta {
+  color: var(--app-muted);
+  font-size: 13px;
+}
+
+.dashboard-task-side {
+  justify-items: end;
+  align-content: start;
+  flex: 0 0 auto;
+}
+
+.dashboard-task-side small {
+  color: var(--app-muted);
+}
+
+.dashboard-signal-row {
+  align-items: center;
+}
+
+.dashboard-signal-row > div {
+  min-width: 0;
+}
+
+.dashboard-signal-row strong,
+.dashboard-signal-row p,
+.dashboard-task-title-row strong,
+.dashboard-task-main p,
+.dashboard-task-meta span {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 1180px) {
+  .dashboard-highlight-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dashboard-chart-grid,
+  .dashboard-main-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .dashboard-highlight-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-task-row,
+  .dashboard-signal-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .dashboard-task-side {
+    justify-items: start;
+  }
+
+  .dashboard-chart-body {
+    height: 220px;
+  }
+
+  .dashboard-chart-footer,
+  .dashboard-highlight-meta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

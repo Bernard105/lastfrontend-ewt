@@ -1,0 +1,67 @@
+.connections-panel-body,
+.connections-section-stack,
+.connections-add-form,
+.connections-add-form label,
+.connections-section,
+.connections-card,
+.connections-person-main {
+  display: grid;
+  gap: 14px;
+}
+
+.connections-summary-row,
+.connections-section-head,
+.connections-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.connections-add-form {
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+}
+
+.connections-add-form label > span {
+  color: var(--app-muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.connections-section {
+  padding-top: 4px;
+}
+
+.connections-section-head {
+  justify-content: space-between;
+}
+
+.connections-card {
+  padding: 16px;
+  border-radius: 20px;
+  border: 1px solid var(--app-border);
+  background: var(--surface-card-2);
+}
+
+.connections-person-main {
+  grid-template-columns: 44px minmax(0, 1fr);
+  align-items: center;
+}
+
+.connections-person-main p,
+.connections-person-main small,
+.connections-empty-inline {
+  margin: 4px 0 0;
+  color: var(--app-muted);
+}
+
+.connections-empty-inline {
+  padding: 12px 0 0;
+}
+
+@media (max-width: 640px) {
+  .connections-add-form {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,25 @@
+EasyWorkTogether frontend deploy notes
+=====================================
+
+Framework/runtime
+-----------------
+- Framework: Vite + React
+- Build command: npm run build
+- Output directory: dist
+
+Required Vercel environment variables
+-------------------------------------
+- VITE_API_BASE_URL=https://your-render-backend.onrender.com
+- VITE_ENABLE_DEMO_AUTH=false
+
+Routing
+-------
+- vercel.json rewrites every route to /index.html so SPA routes survive refresh.
+- Verified routes to support directly: /login, /register, /workspaces, /tasks, /oauth/callback
+
+Production integration notes
+----------------------------
+- FRONTEND_BASE_URL on Render must point to this Vercel domain.
+- OAuth providers are read from /api/oauth/providers and hidden automatically when secrets are missing.
+- OAuth callback now exchanges a one-time code instead of accepting a session token in the query string.
+- WebSocket auth now obtains a short-lived ws_ticket before connecting.

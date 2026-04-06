@@ -1,0 +1,126 @@
+.workspace-access-panel {
+  display: grid;
+  gap: 18px;
+}
+
+.workspace-access-copy p,
+.workspace-access-card p,
+.workspace-access-card small,
+.workspace-access-empty {
+  margin: 6px 0 0;
+  color: var(--app-muted);
+}
+
+.workspace-access-form,
+.workspace-access-grid,
+.workspace-access-list {
+  display: grid;
+  gap: 12px;
+}
+
+.workspace-access-form {
+  grid-template-columns: minmax(0, 1.2fr) minmax(180px, 0.6fr) auto;
+  align-items: end;
+}
+
+.workspace-access-form label {
+  display: grid;
+  gap: 8px;
+}
+
+.workspace-access-form label > span,
+.workspace-access-section-head {
+  color: var(--app-muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.workspace-access-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.workspace-access-section {
+  display: grid;
+  gap: 12px;
+  padding: 18px;
+  border-radius: 22px;
+  border: 1px solid var(--app-border);
+  background: var(--surface-card-2);
+}
+
+.workspace-access-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.workspace-access-card {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 14px;
+  border-radius: 18px;
+  border: 1px solid var(--app-border);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.workspace-access-card strong,
+.workspace-access-copy strong,
+.workspace-access-chip span {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.workspace-access-actions,
+.workspace-access-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.workspace-access-link,
+.workspace-access-chip {
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: 14px;
+  border: 1px solid var(--app-border);
+  background: var(--panel-soft);
+  color: var(--app-text);
+  cursor: pointer;
+}
+
+.workspace-access-link.is-danger {
+  color: var(--danger);
+  border-color: rgba(255, 118, 118, 0.22);
+  background: rgba(255, 118, 118, 0.08);
+}
+
+.workspace-access-chip {
+  text-align: left;
+  display: grid;
+  gap: 2px;
+  padding-block: 10px;
+}
+
+.workspace-access-chip small {
+  color: var(--app-muted);
+}
+
+.workspace-access-panel.is-compact .workspace-access-form {
+  grid-template-columns: 1fr;
+}
+
+@media (max-width: 900px) {
+  .workspace-access-form,
+  .workspace-access-grid,
+  .workspace-access-card {
+    grid-template-columns: 1fr;
+    flex-direction: column;
+  }
+
+  .workspace-access-actions > * {
+    width: 100%;
+  }
+}

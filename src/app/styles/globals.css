@@ -1,0 +1,132 @@
+* {
+  box-sizing: border-box;
+}
+
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background:
+    radial-gradient(circle at top, rgba(106, 203, 255, 0.08), transparent 24%),
+    radial-gradient(circle at 20% 20%, rgba(77, 140, 255, 0.12), transparent 24%),
+    var(--app-bg);
+  color: var(--app-text);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background 180ms ease, color 180ms ease;
+}
+
+body[data-app-theme='light'] {
+  background:
+    radial-gradient(circle at top, rgba(46, 124, 255, 0.05), transparent 24%),
+    radial-gradient(circle at 80% 10%, rgba(22, 103, 245, 0.06), transparent 20%),
+    var(--app-bg);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  min-width: 0;
+}
+
+button {
+  outline: none;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+a:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 4px var(--ring);
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  color: var(--app-text);
+  background: var(--panel-soft);
+  border: 1px solid var(--app-border);
+  border-radius: 16px;
+  padding: 13px 15px;
+  transition: border-color 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
+input:hover,
+textarea:hover,
+select:hover {
+  border-color: var(--accent-border);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+select option,
+select optgroup {
+  background: #0f1a2d;
+  color: #f4f7fb;
+}
+
+:root[data-app-theme='light'] select option,
+:root[data-app-theme='light'] select optgroup {
+  background: #ffffff;
+  color: #172031;
+}
+
+h1,
+h2,
+h3,
+p,
+small,
+strong,
+.ui-caption,
+.ui-inline-help {
+  overflow-wrap: anywhere;
+}
+
+a,
+button,
+button span,
+.app-btn,
+.app-btn > span:last-child,
+.suite-nav-link,
+.suite-mobile-link {
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--app-muted-2);
+}
+
+::selection {
+  background: rgba(106, 203, 255, 0.24);
+}

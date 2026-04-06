@@ -1,0 +1,218 @@
+.admin-shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+}
+
+.admin-shell-sidebar {
+  position: sticky;
+  top: 0;
+  min-height: 100vh;
+  background: rgba(5, 11, 24, 0.88);
+  border-right: 1px solid var(--app-border);
+  backdrop-filter: blur(18px);
+}
+
+:root[data-app-theme='light'] .admin-shell-sidebar {
+  background: rgba(248, 250, 255, 0.88);
+}
+
+.admin-shell-sidebar-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding: 28px 22px;
+  min-height: 100vh;
+}
+
+.admin-shell-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.admin-shell-brand img {
+  width: 42px;
+  height: 42px;
+}
+
+.admin-shell-brand strong {
+  display: block;
+  font-size: 18px;
+}
+
+.admin-shell-brand span,
+.admin-shell-sidebar-meta p,
+.admin-shell-user-card p,
+.admin-shell-user-card small,
+.admin-shell-nav-link small,
+.admin-shell-header p {
+  color: var(--app-muted);
+}
+
+.admin-shell-sidebar-meta {
+  display: grid;
+  gap: 12px;
+  padding: 18px;
+  border-radius: 22px;
+  background: var(--surface-card-2);
+  border: 1px solid var(--app-border);
+}
+
+.admin-shell-sidebar-meta p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.admin-shell-nav {
+  display: grid;
+  gap: 10px;
+}
+
+.admin-shell-nav-link {
+  display: grid;
+  gap: 4px;
+  padding: 14px 16px;
+  border-radius: 18px;
+  border: 1px solid transparent;
+  background: transparent;
+  transition: background 160ms ease, border-color 160ms ease, transform 160ms ease;
+}
+
+.admin-shell-nav-link:hover,
+.admin-shell-nav-link.active {
+  background: var(--surface-card-2);
+  border-color: var(--accent-border);
+  transform: translateY(-1px);
+}
+
+.admin-shell-nav-link span {
+  font-weight: 700;
+}
+
+.admin-shell-sidebar-footer {
+  margin-top: auto;
+  display: grid;
+  gap: 16px;
+}
+
+.admin-shell-user-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 20px;
+  background: var(--surface-card-2);
+  border: 1px solid var(--app-border);
+}
+
+.admin-shell-user-card strong,
+.admin-shell-user-card p,
+.admin-shell-user-card small {
+  display: block;
+}
+
+.admin-shell-user-card p,
+.admin-shell-user-card small {
+  margin-top: 4px;
+}
+
+.admin-shell-footer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.admin-shell-main {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-shell-header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 28px 28px 20px;
+  background: linear-gradient(180deg, rgba(7, 17, 31, 0.94), rgba(7, 17, 31, 0.76));
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--app-border);
+}
+
+:root[data-app-theme='light'] .admin-shell-header {
+  background: linear-gradient(180deg, rgba(244, 247, 251, 0.94), rgba(244, 247, 251, 0.8));
+}
+
+.admin-shell-header h1 {
+  margin: 8px 0 0;
+  font-size: clamp(30px, 4vw, 44px);
+  letter-spacing: -0.05em;
+}
+
+.admin-shell-header p {
+  margin: 10px 0 0;
+  max-width: 780px;
+  line-height: 1.65;
+}
+
+.admin-shell-header-tools {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.admin-shell-content {
+  padding: 28px;
+}
+
+.admin-shell-mobile-nav {
+  display: none;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 16px 28px 0;
+}
+
+.admin-shell-mobile-link {
+  flex: 0 0 auto;
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--app-border);
+  background: var(--panel-soft);
+}
+
+.admin-shell-mobile-link.active {
+  border-color: var(--accent-border);
+  color: var(--app-accent);
+}
+
+@media (max-width: 1120px) {
+  .admin-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-shell-sidebar {
+    display: none;
+  }
+
+  .admin-shell-mobile-nav {
+    display: flex;
+  }
+}
+
+@media (max-width: 720px) {
+  .admin-shell-header,
+  .admin-shell-content,
+  .admin-shell-mobile-nav {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .admin-shell-header {
+    padding-top: 22px;
+  }
+}

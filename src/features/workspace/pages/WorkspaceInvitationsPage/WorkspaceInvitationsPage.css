@@ -1,0 +1,172 @@
+.invite-toolbar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.invite-summary-grid,
+.invite-grid {
+  display: grid;
+  gap: 18px;
+}
+
+.invite-summary-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-bottom: 18px;
+}
+
+.invite-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.invite-summary-card {
+  min-width: 0;
+  padding: 22px;
+}
+
+.invite-summary-label {
+  color: var(--app-muted);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.invite-summary-value {
+  margin-top: 12px;
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 800;
+  letter-spacing: -0.05em;
+}
+
+.invite-summary-meta,
+.invite-actions,
+.invite-card-topline,
+.invite-suggestion-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.invite-summary-meta {
+  margin-top: 12px;
+  color: var(--app-muted);
+  font-size: 13px;
+}
+
+.invite-list,
+.invite-form,
+.invite-suggestion-box {
+  display: grid;
+  gap: 12px;
+}
+
+.invite-inline-note,
+.invite-empty-inline {
+  padding: 14px 16px;
+  border-radius: 18px;
+  border: 1px solid var(--app-border);
+  background: var(--surface-card-2);
+  color: var(--app-muted);
+  line-height: 1.6;
+}
+
+.invite-form label {
+  display: grid;
+  gap: 8px;
+}
+
+.invite-form label span,
+.invite-card p,
+.invite-card small,
+.invite-suggestion span {
+  color: var(--app-muted);
+}
+
+.invite-card,
+.invite-suggestion {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  padding: 18px;
+  border-radius: 22px;
+  border: 1px solid var(--app-border);
+  background: var(--surface-card-2);
+}
+
+.invite-card-main {
+  min-width: 0;
+  display: grid;
+  gap: 6px;
+}
+
+.invite-card-main,
+.invite-suggestion > div {
+  min-width: 0;
+}
+
+.invite-card strong,
+.invite-card p,
+.invite-card small,
+.invite-suggestion strong,
+.invite-suggestion span {
+  overflow-wrap: anywhere;
+}
+
+.invite-secondary {
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 14px;
+  cursor: pointer;
+  border: 1px solid var(--app-border);
+  background: var(--panel-soft);
+  color: var(--app-text);
+}
+
+.invite-secondary.danger {
+  color: var(--danger);
+  border-color: rgba(255, 118, 118, 0.18);
+  background: rgba(255, 118, 118, 0.08);
+}
+
+.invite-suggestion {
+  width: 100%;
+  text-align: left;
+}
+
+.invite-actions-compact {
+  justify-content: flex-end;
+}
+
+@media (max-width: 1100px) {
+  .invite-summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .invite-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .invite-summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .invite-card,
+  .invite-suggestion {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .invite-actions,
+  .invite-actions > *,
+  .invite-form .app-btn,
+  .invite-secondary,
+  .invite-toolbar-actions > * {
+    width: 100%;
+  }
+}

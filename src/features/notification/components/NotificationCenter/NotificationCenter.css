@@ -1,0 +1,169 @@
+.notification-center {
+  position: relative;
+}
+
+.notification-trigger-icon {
+  width: 22px;
+  height: 22px;
+  display: block;
+  color: var(--app-text);
+}
+
+.notification-panel {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  width: min(420px, calc(100vw - 32px));
+  max-height: min(72vh, 720px);
+  display: grid;
+  gap: 14px;
+  padding: 18px;
+  border-radius: 24px;
+  border: 1px solid var(--app-border);
+  background: var(--panel-strong);
+  box-shadow: var(--shadow-soft);
+  backdrop-filter: blur(20px);
+  z-index: 80;
+}
+
+.notification-panel-header,
+.notification-card-top,
+.notification-card-actions,
+.notification-filter-row,
+.notification-card-meta {
+  display: flex;
+  align-items: center;
+}
+
+.notification-panel-header,
+.notification-card-top,
+.notification-card-meta {
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.notification-panel-header strong {
+  display: block;
+  font-size: 18px;
+}
+
+.notification-panel-header p,
+.notification-card-body p,
+.notification-empty,
+.notification-card-top span {
+  margin: 0;
+  color: var(--app-muted);
+}
+
+.notification-link-btn,
+.notification-filter-pill,
+.notification-action-btn {
+  border: 1px solid var(--app-border);
+  background: var(--panel-soft);
+  color: var(--app-text);
+  cursor: pointer;
+}
+
+.notification-link-btn,
+.notification-action-btn {
+  min-height: 38px;
+  padding: 0 14px;
+  border-radius: 12px;
+  font-weight: 700;
+}
+
+.notification-link-btn:disabled,
+.notification-action-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.notification-filter-row {
+  gap: 8px;
+}
+
+.notification-filter-pill {
+  min-height: 36px;
+  padding: 0 14px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.notification-filter-pill.is-active,
+.notification-action-btn.accept {
+  color: white;
+  border-color: transparent;
+  background: linear-gradient(135deg, var(--app-accent-strong), var(--app-accent));
+}
+
+.notification-list {
+  display: grid;
+  gap: 10px;
+  overflow: auto;
+  min-height: 120px;
+}
+
+.notification-empty {
+  padding: 24px;
+  text-align: center;
+  border-radius: 18px;
+  border: 1px dashed var(--app-border);
+}
+
+.notification-card {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 12px;
+  padding: 14px;
+  border-radius: 20px;
+  border: 1px solid transparent;
+  background: rgba(255, 255, 255, 0.025);
+  cursor: pointer;
+  text-align: left;
+}
+
+.notification-card:hover {
+  border-color: var(--accent-border);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.notification-card.is-unread {
+  border-color: rgba(106, 203, 255, 0.2);
+  background: rgba(106, 203, 255, 0.08);
+}
+
+.notification-card-body {
+  display: grid;
+  gap: 10px;
+}
+
+.notification-card-top strong {
+  font-size: 14px;
+}
+
+.notification-card-top span {
+  font-size: 12px;
+}
+
+.notification-card-body p {
+  line-height: 1.55;
+}
+
+.notification-card-actions {
+  gap: 10px;
+}
+
+.notification-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--app-accent);
+  box-shadow: 0 0 0 6px rgba(106, 203, 255, 0.12);
+}
+
+@media (max-width: 720px) {
+  .notification-panel {
+    right: -8px;
+    width: min(100vw - 24px, 420px);
+  }
+}
